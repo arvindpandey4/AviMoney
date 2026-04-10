@@ -1,0 +1,48 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Android
+*.keystore
+!debug.keystore
+local.properties
+.gradle/
+frontend/android/app/build/
+frontend/android/build/
+
+# iOS
+frontend/ios/Pods/
+frontend/ios/build/
+*.xcuserstate
+
+# React Native
+*.jsbundle
+
+# Kiro
+.kiro/
